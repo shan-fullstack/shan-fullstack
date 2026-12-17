@@ -11,6 +11,9 @@
 <div align="center">
   <a href="mailto:shan.fullstack@gmail.com">
     <img src="https://img.shields.io/badge/Email-shan.fullstack%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=10B981" alt="Email" />
+  </a>  
+  <a href="https://www.linkedin.com/in/shan-fullstack">
+    <img src="https://img.shields.io/badge/LinkedIn-shan--fullstack-0D1117?style=for-the-badge&logo=linkedin&logoColor=10B981" alt="LinkedIn" />
   </a>
   <a href="https://github.com/shan-fullstack?tab=followers">
     <img src="https://img.shields.io/github/followers/shan-fullstack?label=Followers&style=for-the-badge&color=10B981&labelColor=0D1117&logo=github" alt="GitHub Followers" />
